@@ -1,0 +1,34 @@
+Jupyter notebooks are files that allow one to use both markdown textblocks and executable codeblocks.
+(So you can read/write and code side-by-side).
+
+This document will tell you how to get started with Jupyter notebooks in this class.
+
+1. Download the Jupyter notebook file that you want to work on. Jupyter notebooks
+have the .ipynb file extension (that stands for "interactive python notebook").
+
+2. To "open" a Jupyter notebook file, we can use a service like Google Colab.
+Either navigate to Google Colab by searching "Google Colab" in your browser's search
+engine, or go there directly with the link https://colab.research.google.com/).
+
+3. If you see a pop-up window named "Open notebook", then in the navigation bar of this 
+pop-up, click "Upload" and then either browse and find your downloaded .ipynb
+file, or drag and drop it into the window.
+
+4. If you didn't see this pop-up window, then click the "File" menu and the "Upload 
+notebook" option in the drop-down menu from there.
+
+You should now see the notebook. 
+You can read through the text and interact with the notebook at your own pace.
+
+P.S. Note that, as you run code blocks in the notebook, you are implicitly "saving" this
+work in the notebook itself. So if you write "a = 3" and run this (which tells the computer
+to set the variable `a` to the number 3), and then write "a = 5" and run this
+(which tells the computer to set the variable `a` to the number 5), you will have
+effectively overwritten the assignment "a = 3".
+
+Sometimes you will need to run one code-block before another can run without
+an error (e.g. if you want to run "b + 5" to see what the addition is, then you
+will have had to run "b = 3" beforehand or whatever, or else the computer will error,
+not knowing what `b` is). If you get stuck, please feel free to ask me for help; I wanted to
+give you a tool that you could use in the class, so there aren't any points associated
+to the Jupyter Notebooks.
